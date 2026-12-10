@@ -1,0 +1,35 @@
+{
+  "name": "vor_zaa",
+  "robloxUserId": 888059452,
+  "links": [
+    { "label": "Discord", "url": "https://discordapp.com/users/782665781577121833" },
+    { "label": "Roblox", "url": "https://www.roblox.com/users/888059452/profile" }
+  ],
+  "intro": "Roblox scripter working in Luau for 5 years, mostly on backend, data and gameplay systems. Former senior developer at PlayVerse. I’ve also scripted for climb a mountain, Crafting RNG and Ore Incremental.",
+
+  "games": [
+    { "placeId": 103120571981776, "title": "climb a mountain", "role": "Scripter", "note": "Contributed to 6M+ visits, 1.5K peak CCU" },
+    { "placeId": 102355196524321, "title": "+1 Looks per Click", "role": "Former senior developer, PlayVerse", "note": "World 10 update" },
+    { "placeId": 115466523182449, "title": "+1 Speed Spidey Keyboard Escape", "role": "Former senior developer, PlayVerse", "note": "Worlds 2–4, merged 4 places into one codebase" },
+    { "placeId": 79293562788964, "title": "+1 Speed Batman Keyboard Escape", "role": "Former senior developer, PlayVerse", "note": "World 2 update" },
+    { "placeId": 18512265203, "title": "Crafting RNG", "role": "Scripter", "note": "Contributed to ~600K visits" },
+    { "placeId": 93445850351820, "title": "Ore Incremental", "role": "Scripter", "note": "" },
+    { "placeId": 17428520796, "title": "Work at Blau Hotel & Resort RP", "role": "Update scripter", "note": "Cameras, bowling, arcade, NPC food ordering, onboarding" }
+  ],
+
+  "groups": [],
+
+  "systems": [
+    { "title": "Global leaderboards", "youtube": "6QQiYuzgaso", "desc": "OOP leaderboard system with modular event tracking, rate limiting and caching. Passed a dev test set by the founder of NFL Universe Football. Code on request." },
+    { "title": "Combat system", "video": "https://vorzaa.carrd.co/assets/videos/video07.mp4", "thumb": "https://vorzaa.carrd.co/assets/videos/video07_poster.jpg", "desc": "Raycast hit detection, client and server state checks, replicated hits and blocks, physics knockback." },
+    { "title": "Team shooter (unreleased)", "youtube": "JZdRZqVo3xA", "desc": "Backend for a 4-person team on Knit and Rojo: client state, UI, sound and animation frameworks. 15K+ lines." },
+    { "title": "Missile guidance", "youtube": "hVME1DNL0HU", "desc": "Proportional navigation using CFrame math and constraints. 99% hit rate." },
+    { "title": "Dig!", "youtube": "6p8ocltgSaQ", "desc": "Spins, daily rewards, inventory, auto-mine gamepass, zone teleports and the store." },
+    { "title": "UGC inventory", "youtube": "bg4Y6epQ5oU", "desc": "Equip catalog clothing and auras with HumanoidDescription and MarketplaceService." },
+    { "title": "Tools", "youtube": "_fVN36E_HOY", "desc": "Raycast lightning, guided airstrikes, ragdolls and black-hole gravity." },
+    { "title": "Click and Get Rich", "youtube": "AWUsd8hvom8", "desc": "Data saving, currency, notifications, UI animation and monetization." }
+  ],
+
+  "about": "Based in Seattle. 5 years in Roblox Studio and 7 years programming overall, including Python, Java and JavaScript.",
+  "contact": { "text": "Need a scripter?", "label": "Message me on Discord", "url": "https://discordapp.com/users/782665781577121833" }
+}
